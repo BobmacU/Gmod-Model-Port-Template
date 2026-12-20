@@ -106,8 +106,7 @@ $illumposition -0.185 -0.314 37.536
 $ambientboost
 $mostlyopaque
 
-// Maxverts and Unlock Define Bones
-$maxverts 65536 65536
+// Unlock Define Bones
 $unlockdefinebones
 
 // Surface Properties

@@ -29,7 +29,6 @@ $illumposition -0.185 -0.314 37.536          // Lighting origin
 $ambientboost                                // Indicates the model be rendered with the ambient boost heuristic
 $mostlyopaque                                // Improves lighting on translucent materials
 
-$maxverts 65536 65536                        // It defines when to split and the maximum amount of vertices allowed in each model
 $unlockdefinebones                           // use the bone positions of the first frame in the last defined smd/dmx file of the qc for the definebone values.
 
 $surfaceprop "flesh"                         // Surfaceprop type, Example : "Flesh" is used on humans, "Metal" will be used for robots.

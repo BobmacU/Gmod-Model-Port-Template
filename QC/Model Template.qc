@@ -29,7 +29,6 @@ $illumposition -0.185 -0.314 37.536
 $ambientboost
 $mostlyopaque
 
-$maxverts 65536 65536
 $unlockdefinebones
 
 $surfaceprop "flesh"
