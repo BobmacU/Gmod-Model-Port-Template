@@ -1,0 +1,348 @@
+{
+  "destination_armature": "proportions",
+  "format": 1,
+  "mappings": [
+    {
+      "destination": "ValveBiped.Bip01_Pelvis",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_Pelvis"
+    },
+    {
+      "destination": "ValveBiped.Bip01_Spine",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_Spine"
+    },
+    {
+      "destination": "ValveBiped.Bip01_Spine1",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_Spine1"
+    },
+    {
+      "destination": "ValveBiped.Bip01_Spine2",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_Spine2"
+    },
+    {
+      "destination": "ValveBiped.Bip01_Spine4",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_Spine4"
+    },
+    {
+      "destination": "ValveBiped.Bip01_Neck1",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_Neck1"
+    },
+    {
+      "destination": "ValveBiped.Bip01_Head1",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_Head1"
+    },
+    {
+      "destination": "ValveBiped.forward",
+      "enabled": false,
+      "manual": false,
+      "source": ""
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Clavicle",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Clavicle"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_UpperArm",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_UpperArm"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Forearm",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Forearm"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Hand",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Hand"
+    },
+    {
+      "destination": "ValveBiped.Anim_Attachment_RH",
+      "enabled": false,
+      "manual": false,
+      "source": ""
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger4",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger4"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger41",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger41"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger42",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger42"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger3",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger3"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger31",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger31"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger32",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger32"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger2",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger2"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger21",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger21"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger22",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger22"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger1",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger1"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger11",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger11"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger12",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger12"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger0",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger0"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger01",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger01"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Finger02",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Finger02"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Clavicle",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Clavicle"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_UpperArm",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_UpperArm"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Forearm",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Forearm"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Hand",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Hand"
+    },
+    {
+      "destination": "ValveBiped.Anim_Attachment_LH",
+      "enabled": false,
+      "manual": false,
+      "source": ""
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger4",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger4"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger41",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger41"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger42",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger42"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger3",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger3"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger31",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger31"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger32",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger32"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger2",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger2"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger21",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger21"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger22",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger22"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger1",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger1"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger11",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger11"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger12",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger12"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger0",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger0"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger01",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger01"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Finger02",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Finger02"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Thigh",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Thigh"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Calf",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Calf"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Foot",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Foot"
+    },
+    {
+      "destination": "ValveBiped.Bip01_R_Toe0",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_R_Toe0"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Thigh",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Thigh"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Calf",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Calf"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Foot",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Foot"
+    },
+    {
+      "destination": "ValveBiped.Bip01_L_Toe0",
+      "enabled": true,
+      "manual": false,
+      "source": "ValveBiped.Bip01_L_Toe0"
+    }
+  ],
+  "name": "retarget_profile",
+  "settings": {
+    "copy_destination_geometry": true,
+    "preserve_unmapped": true
+  },
+  "source_armature": "proportions.001"
+}

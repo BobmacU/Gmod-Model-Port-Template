@@ -1,41 +1,41 @@
-$modelname "model name.mdl"         
-$model "model name" "X.dmx"     
+$modelname "model name.mdl"
+$model "model name" "X.dmx"
 
-$bodygroup "Bodygroup Type 1" 
-{          
-	studio "X.dmx"                  
+$bodygroup "Bodygroup Type 1"
+{
+	studio "X.dmx"
 }
 
-$bodygroup "Bodygroup Type 2" 
-{              
-	studio "X.dmx"                  
-	blank                           
+$bodygroup "Bodygroup Type 2"
+{
+	studio "X.dmx"
+	blank
 }
 
-$bodygroup "Bodygroup Type 3" 
-{            
-	studio "X.dmx"                  
-	studio "Y.dmx"                 
-	blank                          
+$bodygroup "Bodygroup Type 3"
+{
+	studio "X.dmx"
+	studio "Y.dmx"
+	blank
 }
 
-$bodygroup "Bodygroup Type 4" 
-{         
-	blank                           
-	studio "X.dmx"                 
+$bodygroup "Bodygroup Type 4"
+{
+	blank
+	studio "X.dmx"
 }
 
-$illumposition -0.185 -0.314 37.536    
-$ambientboost                          
-$mostlyopaque  
- 
-$maxverts 65536 65536 
-$unlockdefinebones  
+$illumposition -0.185 -0.314 37.536
+$ambientboost
+$mostlyopaque
 
-$surfaceprop "flesh"                       
-$contents "solid"                          
+$maxverts 65536 65536
+$unlockdefinebones
 
-$cdmaterials "My material path/My model"                       
+$surfaceprop "flesh"
+$contents "solid"
+
+$cdmaterials "My material path/My model"
 
 $definebone "My bone" "" -0.000005 -0.533615 38.566917 0.000000 0.000000 89.999985 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000
 $definebone "My bone2" "" -0.000005 -0.533615 38.566917 0.000000 0.000000 89.999985 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000
@@ -95,7 +95,7 @@ $bonemerge ValveBiped.Bip01_R_Finger1
 $bonemerge ValveBiped.Bip01_R_Finger11
 $bonemerge ValveBiped.Bip01_R_Finger12
 $bonemerge ValveBiped.Bip01_R_Finger0
-$bonemerge ValveBiped.Bip01_R_Finger01                                                 
+$bonemerge ValveBiped.Bip01_R_Finger01
 
 $jigglebone "Bob"
 {

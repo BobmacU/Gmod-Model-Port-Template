@@ -7,20 +7,20 @@ $bodygroup "Bodygroup Type 1" {        // Defines the name of the bodygroup
 }
 
 // Type 2, Toggle-able bodygroup
-$bodygroup "Bodygroup Type 2" {        // Defines the name of the bodygroup    
+$bodygroup "Bodygroup Type 2" {        // Defines the name of the bodygroup
 	studio "X.dmx"                     // Specifies the mesh used for this bodygroup
 	blank                              // Disabled state
 }
 
 // Type 3, Switch-able bodygroup
-$bodygroup "Bodygroup Type 3" {        // Defines the name of the bodygroup   
+$bodygroup "Bodygroup Type 3" {        // Defines the name of the bodygroup
 	studio "X.dmx"                     // Specifies the mesh used for this bodygroup 1
 	studio "Y.dmx"                     // Specifies the mesh used for this bodygroup 2
 	blank                              // Disabled state
 }
 
 // Type 4, Switch-able but Disabled first bodygroup
-$bodygroup "Bodygroup Type 4" {        // Defines the name of the bodygroup   
+$bodygroup "Bodygroup Type 4" {        // Defines the name of the bodygroup
 	blank                              // Disabled state
 	studio "X.dmx"                     // Specifies the mesh used for this bodygroup
 }
@@ -33,7 +33,7 @@ $maxverts 65536 65536                        // It defines when to split and the
 $unlockdefinebones                           // use the bone positions of the first frame in the last defined smd/dmx file of the qc for the definebone values.
 
 $surfaceprop "flesh"                         // Surfaceprop type, Example : "Flesh" is used on humans, "Metal" will be used for robots.
-$contents "solid"                            // Makes the model solid. 
+$contents "solid"                            // Makes the model solid.
 
 $cdmaterials "My material path/My model"     // Defines the Material folder path
 
@@ -148,7 +148,7 @@ $collisionjoints "Collision Model.dmx"
 	$damping 0.01
 	$rotdamping 0
 	$rootbone "ValveBiped.Bip01_Pelvis"       // Main root for physics
-	
+
 
 	$jointconstrain "valvebiped.bip01_spine" x limit -20.00 20.00 0.00
 	$jointconstrain "valvebiped.bip01_spine" y limit -10.00 10.00 0.00

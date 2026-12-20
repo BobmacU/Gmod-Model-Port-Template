@@ -14,14 +14,14 @@ NoAutoDMXRules                               // Disable Auto DMX Rules
     flexcontroller "[1] Eye Flexes" range 0 1 "Eye - KiraKira"
     flexcontroller "[1] Eye Flexes" range 0 1 "Eye - WhiteEye"
     flexcontroller "[1] Eye Flexes" range 0 1 "Eye - Small"
-	
+
     flexcontroller "[2] Brow Flexes" range 0 1 "Brow - ↑"
     flexcontroller "[2] Brow Flexes" range 0 1 "Brow - ↓"
     flexcontroller "[2] Brow Flexes" range 0 1 "Brow - Sad"
     flexcontroller "[2] Brow Flexes" range 0 1 "Brow - Angry"
 
     flexcontroller "[3] Highlight Flexes" range 0 1 "Highlights - X"
-	
+
     flexcontroller "[4] Mouth Flexes" range 0 1 "Mouth - A"
     flexcontroller "[4] Mouth Flexes" range 0 1 "Mouth - I"
     flexcontroller "[4] Mouth Flexes" range 0 1 "Mouth - U"
@@ -37,7 +37,7 @@ NoAutoDMXRules                               // Disable Auto DMX Rules
     flexcontroller "[4] Mouth Flexes" range 0 1 "Mouth - ○2"
     flexcontroller "[4] Mouth Flexes" range 0 1 "Mouth - ▲"
     flexcontroller "[4] Mouth Flexes" range 0 1 "Mouth - ▲2"
-	
+
 
     // Define Flex Rules
     "%Blink"                          = "Blink"
@@ -102,17 +102,17 @@ $bodygroup "Hat2" {
 }
 
 // Model Properties
-$illumposition -0.185 -0.314 37.536    
-$ambientboost                          
-$mostlyopaque  
+$illumposition -0.185 -0.314 37.536
+$ambientboost
+$mostlyopaque
 
 // Maxverts and Unlock Define Bones
 $maxverts 65536 65536
 $unlockdefinebones
 
 // Surface Properties
-$surfaceprop "flesh"                       
-$contents "solid"   
+$surfaceprop "flesh"
+$contents "solid"
 
 // Material Paths
 $cdmaterials "My Model/Pal/"
@@ -227,7 +227,7 @@ $jigglebone "Bell"
 	}
 }
 
-$jigglebone "Hoodie"               
+$jigglebone "Hoodie"
 {
 	is_flexible
 	{
@@ -439,7 +439,7 @@ $jigglebone "Ear.L.002"
 	}
 }
 
-$jigglebone "WhiskerTop.L"               
+$jigglebone "WhiskerTop.L"
 {
 	is_flexible
 	{
@@ -455,7 +455,7 @@ $jigglebone "WhiskerTop.L"
 	}
 }
 
-$jigglebone "WhiskerTop.R"               
+$jigglebone "WhiskerTop.R"
 {
 	is_flexible
 	{
@@ -471,7 +471,7 @@ $jigglebone "WhiskerTop.R"
 	}
 }
 
-$jigglebone "WhiskerTop.L.001"               
+$jigglebone "WhiskerTop.L.001"
 {
 	is_flexible
 	{
@@ -487,7 +487,7 @@ $jigglebone "WhiskerTop.L.001"
 	}
 }
 
-$jigglebone "WhiskerTop.R.001"               
+$jigglebone "WhiskerTop.R.001"
 {
 	is_flexible
 	{
@@ -503,7 +503,7 @@ $jigglebone "WhiskerTop.R.001"
 	}
 }
 
-$jigglebone "WhiskerBottom.L"               
+$jigglebone "WhiskerBottom.L"
 {
 	is_flexible
 	{
@@ -519,7 +519,7 @@ $jigglebone "WhiskerBottom.L"
 	}
 }
 
-$jigglebone "WhiskerBottom.L.001"               
+$jigglebone "WhiskerBottom.L.001"
 {
 	is_flexible
 	{
@@ -535,7 +535,7 @@ $jigglebone "WhiskerBottom.L.001"
 	}
 }
 
-$jigglebone "WhiskerBottom.R"               
+$jigglebone "WhiskerBottom.R"
 {
 	is_flexible
 	{
@@ -551,7 +551,7 @@ $jigglebone "WhiskerBottom.R"
 	}
 }
 
-$jigglebone "WhiskerBottom.R.001"               
+$jigglebone "WhiskerBottom.R.001"
 {
 	is_flexible
 	{
@@ -567,7 +567,7 @@ $jigglebone "WhiskerBottom.R.001"
 	}
 }
 
-$jigglebone "Tail.001" 
+$jigglebone "Tail.001"
 {
 	is_flexible
 	{
@@ -586,7 +586,7 @@ $jigglebone "Tail.001"
 	}
 }
 
-$jigglebone "Tail.002" 
+$jigglebone "Tail.002"
 {
 	is_flexible
 	{
@@ -605,7 +605,7 @@ $jigglebone "Tail.002"
 	}
 }
 
-$jigglebone "Tail.003" 
+$jigglebone "Tail.003"
 {
 	is_flexible
 	{
@@ -624,7 +624,7 @@ $jigglebone "Tail.003"
 	}
 }
 
-$jigglebone "Tail.004" 
+$jigglebone "Tail.004"
 {
 	is_flexible
 	{
@@ -643,7 +643,7 @@ $jigglebone "Tail.004"
 	}
 }
 
-$jigglebone "Tail.005" 
+$jigglebone "Tail.005"
 {
 	is_flexible
 	{
@@ -662,7 +662,7 @@ $jigglebone "Tail.005"
 	}
 }
 
-$jigglebone "Tail.006" 
+$jigglebone "Tail.006"
 {
 	is_flexible
 	{
@@ -701,7 +701,7 @@ $ikautoplaylock "lfoot" 0.5 0.1
 
 // Sequences
 $sequence Proportion anims/proportions delta subtract Proportion 1 numframes 1 autoplay hidden
-$sequence ragdoll anims/ragdoll.smd ACT_DIERAGDOLL 1 
+$sequence ragdoll anims/ragdoll.smd ACT_DIERAGDOLL 1
 
 // Animations
 $includemodel "f_anm.mdl"
